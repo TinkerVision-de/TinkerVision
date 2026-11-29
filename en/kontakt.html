@@ -156,7 +156,8 @@
       letter-spacing: 0.02em;
     }
     .soon-note { color: var(--muted); font-size: 0.8rem; text-align: center; margin: 8px 0 0; }
-    .soon span {
+    .soon a { color: inherit; text-decoration: none; cursor: pointer; }
+    .soon span, .soon a {
       display: flex;
       align-items: center;
       justify-content: center;
@@ -166,6 +167,7 @@
       position: relative;
       z-index: 1;
     }
+    .soon > span { padding-left: 24px; }
     .soon img {
       width: 28px;
       height: 28px;
@@ -228,11 +230,11 @@
       </div>
     </form>
     <hr class="split-rule">
-    <button class="soon" type="button" disabled aria-describedby="soon-note">
-      <span><img src="../whatsapp.png" alt="" width="28" height="28"> WhatsApp</span>
-      <span><img class="x-logo" src="../X.png" alt="" width="36" height="36"> / Former Twitter</span>
-    </button>
-    <p class="soon-note" id="soon-note" data-i18n="soon">WhatsApp and X are coming soon.</p>
+    <div class="soon">
+      <a href="https://wa.me/4915205374648" target="_blank" rel="noopener"><img src="../whatsapp.png" alt="" width="28" height="28"> WhatsApp</a>
+      <span aria-describedby="soon-note"><img class="x-logo" src="../X.png" alt="" width="36" height="36"> / Former Twitter</span>
+    </div>
+    <p class="soon-note" id="soon-note" data-i18n="soon">X is coming soon.</p>
   </main>
   <footer>
     <span>© 2026 TinkerVision</span>
@@ -245,7 +247,7 @@
   <script>
     const T = {
       de: {
-        soon: "WhatsApp und X folgen in Kürze.",
+        soon: "X folgt in Kürze.",
         back: "← Zurück",
         title: "Kontakt",
         lead: "Idee, Auftrag oder Frage — kurz schreiben.",
@@ -262,7 +264,7 @@
         widerruf: "Widerruf"
       },
       en: {
-        soon: "WhatsApp and X are coming soon.",
+        soon: "X is coming soon.",
         back: "← Back",
         title: "Contact",
         lead: "Idea, commission or question — drop a line.",
